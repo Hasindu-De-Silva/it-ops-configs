@@ -1,0 +1,5 @@
+# Firewall rules (baseline)
+ALLOW TCP 443 IN   # HTTPS web server
+ALLOW TCP 22  IN   # SSH from admin network only
+DENY  TCP 23  IN   # Block Telnet (insecure)
+DENY  ALL     IN   # Default deny
